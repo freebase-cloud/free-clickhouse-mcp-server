@@ -1,0 +1,22 @@
+# GitHub repo metadata for freebase-cloud/free-clickhouse-mcp-server
+
+DESCRIPTION (About field / Google title tag):
+Free ClickHouse MCP server — free cloud ClickHouse OLAP database for Claude, ChatGPT and AI analytics
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (13):
+mcp
+mcp-server
+clickhouse
+olap
+analytics
+columnar
+database
+claude
+chatgpt
+ai-agent
+free
+model-context-protocol
+dbaas
